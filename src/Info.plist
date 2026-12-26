@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleDevelopmentRegion</key><string>en</string>
+<key>CFBundleExecutable</key><string>LevelRider</string>
+<key>CFBundleIdentifier</key><string>com.jonathansieswerda.LevelRider</string>
+<key>CFBundleName</key><string>Level Rider</string>
+<key>CFBundlePackageType</key><string>BNDL</string>
+<key>CFBundleShortVersionString</key><string>0.3.0</string>
+<key>CFBundleVersion</key><string>3</string>
+<key>LSMinimumSystemVersion</key><string>12.0</string>
+<key>AudioComponents</key><array><dict>
+<key>type</key><string>aufx</string>
+<key>subtype</key><string>LvRd</string>
+<key>manufacturer</key><string>JSie</string>
+<key>name</key><string>Jonathan Sieswerda: Level Rider</string>
+<key>description</key><string>Level Rider</string>
+<key>version</key><integer>768</integer>
+<key>factoryFunction</key><string>LevelRiderFactory</string>
+<key>sandboxSafe</key><true/>
+</dict></array>
+</dict></plist>
